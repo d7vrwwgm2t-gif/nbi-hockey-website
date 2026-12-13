@@ -2,13 +2,13 @@
 name: Update MoneyPuck Data
 
 on:
+  schedule:
+    - cron: "0 5 * * *"
+      timezone: "America/Toronto"
   workflow_dispatch:
-  push:
-    branches:
-      - feature/automatic-moneypuck-updates
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: moneypuck-update
@@ -16,7 +16,9 @@ concurrency:
 
 jobs:
   update-moneypuck:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 15
 
     steps:
       - name: Check out repository
@@ -36,3 +38,9 @@ jobs:
 
       - name: Verify updated files
         run: git diff --stat
+
+      - name: Commit updated MoneyPuck data
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Automatically update MoneyPuck data"
+          file_pattern: "moneypuck-data/*/*.json"
