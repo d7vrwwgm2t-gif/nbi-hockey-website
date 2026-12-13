@@ -1,0 +1,35 @@
+
+name: Update MoneyPuck Data
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: moneypuck-update
+  cancel-in-progress: false
+
+jobs:
+  update-moneypuck:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Download and validate MoneyPuck data
+        run: npx tsx scripts/update-moneypuck.ts --write
+
+      - name: Verify updated files
+        run: git diff --stat
