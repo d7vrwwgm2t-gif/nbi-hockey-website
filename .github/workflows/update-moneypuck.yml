@@ -3,6 +3,9 @@ name: Update MoneyPuck Data
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - feature/automatic-moneypuck-updates
 
 permissions:
   contents: read
