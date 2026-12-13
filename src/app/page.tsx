@@ -365,6 +365,10 @@ export default async function Home() {
             Explore recommended books on hockey, analytics, sport management,
             leadership, and more.
           </p>
+          <p className="mb-6 text-sm text-gray-300">
+            As an Amazon Associate I earn from qualifying purchases.
+          </p>
+
           <FeaturedBooks books={books} />
         </section>
 

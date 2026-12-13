@@ -138,16 +138,22 @@ export default function BookCard({
         {book.description}
       </p>
 
-      {/* Amazon Link */}
+      {/* Amazon Affiliate Link */}
       {amazonUrl && (
-        <a
-          href={amazonUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-auto block rounded-lg border border-[#FFD54A]/40 px-4 py-3 text-center text-sm font-semibold text-[#FFD54A] transition hover:bg-[#FFD54A] hover:text-[#07111F]"
-        >
-          View on Amazon ↗
-        </a>
+        <div className="mt-auto">
+          <a
+            href={amazonUrl}
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            className="block rounded-lg border border-[#FFD54A]/40 px-4 py-3 text-center text-sm font-semibold text-[#FFD54A] transition hover:bg-[#FFD54A] hover:text-[#07111F]"
+          >
+            View on Amazon ↗
+          </a>
+
+          <p className="mt-3 text-center text-xs leading-relaxed text-gray-300">
+            Paid link — we may earn a commission.
+          </p>
+        </div>
       )}
     </article>
   );

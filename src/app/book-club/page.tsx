@@ -29,6 +29,10 @@ export default async function BookClubPage() {
             sport management, leadership, and the ideas
             shaping the future of sport.
           </p>
+
+          <p className="mt-5 text-sm text-gray-400">
+            As an Amazon Associate I earn from qualifying purchases.
+          </p>
         </section>
 
         <BookLibraryFilters books={books} />
