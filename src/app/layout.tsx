@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { Poppins } from "next/font/google";
@@ -108,6 +109,10 @@ export default function RootLayout({
                   Research
                 </Link>
 
+                <Link href="/book-club" className="hover:text-[#4DB5FF]">
+                  Book Club
+                </Link>
+
                 <Link href="/cards" className="hover:text-[#4DB5FF]">
                   Stat Cards
                 </Link>
@@ -115,7 +120,7 @@ export default function RootLayout({
                 <Link href="/depth-charts" className="hover:text-sky-300">
                   Depth Charts
                 </Link>
-                
+
                 <Link href="/about" className="hover:text-[#4DB5FF]">
                   About
                 </Link>

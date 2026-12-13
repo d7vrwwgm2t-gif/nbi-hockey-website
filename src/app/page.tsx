@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { getSubstackPosts } from "@/lib/substack";
-import { getResearchItemsFromSheet } from "@/lib/googleSheets";
+import { getResearchItemsFromSheet, getBooksFromSheet } from "@/lib/googleSheets";
+import FeaturedBooks from "./book-club/FeaturedBooks";
 
 function getRandomResearchItems<T>(items: T[], count: number) {
   return [...items].sort(() => Math.random() - 0.5).slice(0, count);
@@ -34,6 +35,10 @@ const cardFeatures = [
 export default async function Home() {
   const posts = await getSubstackPosts();
   const researchItems = await getResearchItemsFromSheet();
+  const books = await getBooksFromSheet().catch((error) => {
+    console.error("Failed to load Book Club recommendations", error);
+    return [];
+  });
 
   const featuredPost = posts[0];
   const latestPosts = posts.slice(1, 4);
@@ -339,6 +344,32 @@ export default async function Home() {
               </p>
             </div>
           )}
+        </section>
+
+        <section className="mb-20">
+          <div className="mb-6 flex flex-col gap-2 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-[#FFD54A]">
+                NBI Hockey Book Club
+              </p>
+              <h2 className="text-3xl font-bold">Recommended Reading</h2>
+            </div>
+            <Link
+              href="/book-club"
+              className="text-sm font-semibold text-[#4DB5FF] hover:text-[#FFD54A]"
+            >
+              View All Books →
+            </Link>
+          </div>
+          <p className="mb-6 max-w-3xl text-gray-300">
+            Explore recommended books on hockey, analytics, sport management,
+            leadership, and more.
+          </p>
+          <p className="mb-6 text-sm text-gray-300">
+            As an Amazon Associate I earn from qualifying purchases.
+          </p>
+
+          <FeaturedBooks books={books} />
         </section>
 
         <section className="rounded-xl border border-[#4DB5FF]/20 bg-[#0D1B2A]/95 p-8">
