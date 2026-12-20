@@ -1,14 +1,14 @@
 {
   "season": "2026-27",
   "displayLabel": "2026-27",
-  "generatedAt": "2026-12-19T15:16:06.141Z",
+  "generatedAt": "2026-12-20T15:29:59.189Z",
   "datasets": {
     "skaters": true,
     "goalies": true,
     "teams": true
   },
   "counts": {
-    "skaters": 685,
+    "skaters": 688,
     "goalies": 60,
     "teams": 32
   }
