@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T21:50:04.856070+00:00",
+  "generatedAt": "2026-12-26T20:39:12.952830+00:00",
   "teams": [
     {
       "teamName": "Anaheim Ducks",
@@ -8,7 +8,7 @@
       "logoPath": "/team-logos/ANA.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/anaheim-ducks/line-combinations",
-      "updatedAt": "2026-12-25T21:49:34.347860+00:00",
+      "updatedAt": "2026-12-26T20:38:44.050517+00:00",
       "forwards": [
         {
           "line": 1,
@@ -205,12 +205,12 @@
       "logoPath": "/team-logos/BOS.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/boston-bruins/line-combinations",
-      "updatedAt": "2026-12-25T21:49:35.310570+00:00",
+      "updatedAt": "2026-12-26T20:38:44.971377+00:00",
       "forwards": [
         {
           "line": 1,
           "lw": {
-            "name": "Casey Mittelstadt"
+            "name": "Morgan Geekie"
           },
           "c": {
             "name": "Pavel Zacha"
@@ -222,13 +222,13 @@
         {
           "line": 2,
           "lw": {
-            "name": "James Hagens"
+            "name": "Casey Mittelstadt"
           },
           "c": {
             "name": "Fraser Minten"
           },
           "rw": {
-            "name": "Morgan Geekie"
+            "name": "James Hagens"
           }
         },
         {
@@ -249,7 +249,7 @@
             "name": "Tanner Jeannot"
           },
           "c": {
-            "name": "Sean Kuraly"
+            "name": "Ivan Ivan"
           },
           "rw": {
             "name": "Mark Kastelic"
@@ -260,7 +260,7 @@
         {
           "pair": 1,
           "ld": {
-            "name": "Jonathan Aspirot"
+            "name": "Mason Lohrei"
           },
           "rd": {
             "name": "Charlie McAvoy"
@@ -269,28 +269,28 @@
         {
           "pair": 2,
           "ld": {
-            "name": "Mason Lohrei"
-          },
-          "rd": {
-            "name": "Henri Jokiharju"
-          }
-        },
-        {
-          "pair": 3,
-          "ld": {
             "name": "Frederic Brunet"
           },
           "rd": {
             "name": "Connor Clifton"
           }
+        },
+        {
+          "pair": 3,
+          "ld": {
+            "name": "Jonathan Aspirot"
+          },
+          "rd": {
+            "name": "Henri Jokiharju"
+          }
         }
       ],
       "goalies": {
         "starter": {
-          "name": "Jeremy Swayman"
+          "name": "Michael DiPietro"
         },
         "backup": {
-          "name": "Michael DiPietro"
+          "name": "Jeremy Swayman"
         }
       },
       "powerPlay": [
@@ -373,7 +373,7 @@
       ],
       "scratches": [
         {
-          "name": "Ivan Ivan",
+          "name": "Sean Kuraly",
           "position": "C"
         },
         {
@@ -406,7 +406,7 @@
       "logoPath": "/team-logos/BUF.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/buffalo-sabres/line-combinations",
-      "updatedAt": "2026-12-25T21:49:36.241297+00:00",
+      "updatedAt": "2026-12-26T20:38:45.971999+00:00",
       "forwards": [
         {
           "line": 1,
@@ -426,7 +426,7 @@
             "name": "Peyton Krebs"
           },
           "c": {
-            "name": "Josh Norris"
+            "name": "Konsta Helenius"
           },
           "rw": {
             "name": "Jack Quinn"
@@ -438,7 +438,7 @@
             "name": "Tyson Kozak"
           },
           "c": {
-            "name": "Konsta Helenius"
+            "name": "Josh Norris"
           },
           "rw": {
             "name": "Justin Danforth"
@@ -611,7 +611,7 @@
       "logoPath": "/team-logos/CAR.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/carolina-hurricanes/line-combinations",
-      "updatedAt": "2026-12-25T21:49:37.183797+00:00",
+      "updatedAt": "2026-12-26T20:38:46.847424+00:00",
       "forwards": [
         {
           "line": 1,
@@ -730,13 +730,13 @@
               "name": "Mark Jankowski"
             },
             {
+              "name": "Logan Stankoven"
+            },
+            {
               "name": "Nikolaj Ehlers"
             },
             {
               "name": "Alexander Nikishin"
-            },
-            {
-              "name": "Logan Stankoven"
             }
           ]
         }
@@ -800,7 +800,7 @@
       "logoPath": "/team-logos/CBJ.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/columbus-blue-jackets/line-combinations",
-      "updatedAt": "2026-12-25T21:49:38.145455+00:00",
+      "updatedAt": "2026-12-26T20:38:47.710119+00:00",
       "forwards": [
         {
           "line": 1,
@@ -993,7 +993,7 @@
       "logoPath": "/team-logos/CGY.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/calgary-flames/line-combinations",
-      "updatedAt": "2026-12-25T21:49:39.091599+00:00",
+      "updatedAt": "2026-12-26T20:38:48.622780+00:00",
       "forwards": [
         {
           "line": 1,
@@ -1051,7 +1051,7 @@
             "name": "Jacob Middleton"
           },
           "rd": {
-            "name": "Zach Whitecloud"
+            "name": "Simon Nemec"
           }
         },
         {
@@ -1060,7 +1060,7 @@
             "name": "Joel Hanley"
           },
           "rd": {
-            "name": "Simon Nemec"
+            "name": "Zach Whitecloud"
           }
         },
         {
@@ -1075,10 +1075,10 @@
       ],
       "goalies": {
         "starter": {
-          "name": "Dustin Wolf"
+          "name": "Devin Cooley"
         },
         "backup": {
-          "name": "Devin Cooley"
+          "name": "Dustin Wolf"
         }
       },
       "powerPlay": [
@@ -1194,7 +1194,7 @@
       "logoPath": "/team-logos/CHI.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/chicago-blackhawks/line-combinations",
-      "updatedAt": "2026-12-25T21:49:40.062749+00:00",
+      "updatedAt": "2026-12-26T20:38:49.486171+00:00",
       "forwards": [
         {
           "line": 1,
@@ -1217,13 +1217,13 @@
             "name": "Frank Nazar"
           },
           "rw": {
-            "name": "Ryan Donato"
+            "name": "Patrick Kane"
           }
         },
         {
           "line": 3,
           "lw": {
-            "name": "Jordan Greenway"
+            "name": "Ryan Donato"
           },
           "c": {
             "name": "Ryan Greene"
@@ -1261,7 +1261,7 @@
             "name": "Wyatt Kaiser"
           },
           "rd": {
-            "name": "Artyom Levshunov"
+            "name": "Ian Cole"
           }
         },
         {
@@ -1270,7 +1270,7 @@
             "name": "Ethan Del Mastro"
           },
           "rd": {
-            "name": "Ian Cole"
+            "name": "Artyom Levshunov"
           }
         }
       ],
@@ -1299,7 +1299,7 @@
               "name": "Sam Rinzel"
             },
             {
-              "name": "Anton Frondell"
+              "name": "Patrick Kane"
             }
           ]
         },
@@ -1307,19 +1307,19 @@
           "unit": 2,
           "players": [
             {
-              "name": "Andrew Mangiapane"
+              "name": "Oliver Moore"
             },
             {
               "name": "Ryan Donato"
             },
             {
-              "name": "Oliver Moore"
+              "name": "Teuvo Teravainen"
             },
             {
               "name": "Artyom Levshunov"
             },
             {
-              "name": "Teuvo Teravainen"
+              "name": "Anton Frondell"
             }
           ]
         }
@@ -1349,7 +1349,7 @@
               "name": "Luke Glendening"
             },
             {
-              "name": "Jordan Greenway"
+              "name": "Andrew Mangiapane"
             },
             {
               "name": "Ethan Del Mastro"
@@ -1370,8 +1370,8 @@
           "position": "L"
         },
         {
-          "name": "Patrick Kane",
-          "position": "R"
+          "name": "Jordan Greenway",
+          "position": "L"
         },
         {
           "name": "Bowen Byram",
@@ -1391,7 +1391,7 @@
       "logoPath": "/team-logos/COL.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/colorado-avalanche/line-combinations",
-      "updatedAt": "2026-12-25T21:49:40.978979+00:00",
+      "updatedAt": "2026-12-26T20:38:50.391434+00:00",
       "forwards": [
         {
           "line": 1,
@@ -1584,7 +1584,7 @@
       "logoPath": "/team-logos/DAL.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/dallas-stars/line-combinations",
-      "updatedAt": "2026-12-25T21:49:41.977645+00:00",
+      "updatedAt": "2026-12-26T20:38:51.273057+00:00",
       "forwards": [
         {
           "line": 1,
@@ -1787,7 +1787,7 @@
       "logoPath": "/team-logos/DET.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/detroit-red-wings/line-combinations",
-      "updatedAt": "2026-12-25T21:49:42.962801+00:00",
+      "updatedAt": "2026-12-26T20:38:52.166400+00:00",
       "forwards": [
         {
           "line": 1,
@@ -1984,7 +1984,7 @@
       "logoPath": "/team-logos/EDM.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/edmonton-oilers/line-combinations",
-      "updatedAt": "2026-12-25T21:49:43.930786+00:00",
+      "updatedAt": "2026-12-26T20:38:53.070212+00:00",
       "forwards": [
         {
           "line": 1,
@@ -2193,7 +2193,7 @@
       "logoPath": "/team-logos/FLA.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/florida-panthers/line-combinations",
-      "updatedAt": "2026-12-25T21:49:44.881805+00:00",
+      "updatedAt": "2026-12-26T20:38:53.975588+00:00",
       "forwards": [
         {
           "line": 1,
@@ -2382,7 +2382,7 @@
       "logoPath": "/team-logos/LAK.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/los-angeles-kings/line-combinations",
-      "updatedAt": "2026-12-25T21:49:45.917224+00:00",
+      "updatedAt": "2026-12-26T20:38:54.846689+00:00",
       "forwards": [
         {
           "line": 1,
@@ -2575,7 +2575,7 @@
       "logoPath": "/team-logos/MIN.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/minnesota-wild/line-combinations",
-      "updatedAt": "2026-12-25T21:49:46.942329+00:00",
+      "updatedAt": "2026-12-26T20:38:55.703029+00:00",
       "forwards": [
         {
           "line": 1,
@@ -2633,7 +2633,7 @@
             "name": "Quinn Hughes"
           },
           "rd": {
-            "name": "Brock Faber"
+            "name": "Jared Spurgeon"
           }
         },
         {
@@ -2642,7 +2642,7 @@
             "name": "Jonas Brodin"
           },
           "rd": {
-            "name": "Jared Spurgeon"
+            "name": "Brock Faber"
           }
         },
         {
@@ -2764,7 +2764,7 @@
       "logoPath": "/team-logos/MTL.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/montreal-canadiens/line-combinations",
-      "updatedAt": "2026-12-25T21:49:47.984769+00:00",
+      "updatedAt": "2026-12-26T20:38:56.587703+00:00",
       "forwards": [
         {
           "line": 1,
@@ -2811,7 +2811,7 @@
             "name": "Phillip Danault"
           },
           "rw": {
-            "name": "Owen Beck"
+            "name": "Alexandre Texier"
           }
         }
       ],
@@ -2932,16 +2932,16 @@
       ],
       "scratches": [
         {
+          "name": "Owen Beck",
+          "position": "C"
+        },
+        {
           "name": "Zachary Bolduc",
           "position": "R"
         },
         {
           "name": "Ivan Demidov",
           "position": "R"
-        },
-        {
-          "name": "Alexandre Texier",
-          "position": "L"
         },
         {
           "name": "Kaiden Guhle",
@@ -2957,7 +2957,7 @@
       "logoPath": "/team-logos/NJD.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/new-jersey-devils/line-combinations",
-      "updatedAt": "2026-12-25T21:49:48.915515+00:00",
+      "updatedAt": "2026-12-26T20:38:57.539920+00:00",
       "forwards": [
         {
           "line": 1,
@@ -2968,7 +2968,7 @@
             "name": "Jack Hughes"
           },
           "rw": {
-            "name": "Connor Brown"
+            "name": "Jesper Bratt"
           }
         },
         {
@@ -2986,25 +2986,25 @@
         {
           "line": 3,
           "lw": {
-            "name": "Anthony Mantha"
+            "name": "Jesper Boqvist"
           },
           "c": {
             "name": "Evan Rodrigues"
           },
           "rw": {
-            "name": "Jesper Bratt"
+            "name": "Connor Brown"
           }
         },
         {
           "line": 4,
           "lw": {
-            "name": "Amadeus Lombardi"
+            "name": "Anthony Mantha"
           },
           "c": {
-            "name": "Cody Glass"
+            "name": "Amadeus Lombardi"
           },
           "rw": {
-            "name": "Jesper Boqvist"
+            "name": "Stefan Noesen"
           }
         }
       ],
@@ -3125,8 +3125,12 @@
       ],
       "scratches": [
         {
-          "name": "Stefan Noesen",
-          "position": "R"
+          "name": "Cody Glass",
+          "position": "C"
+        },
+        {
+          "name": "Ben Steeves",
+          "position": "L"
         },
         {
           "name": "Johnathan Kovacevic",
@@ -3146,7 +3150,7 @@
       "logoPath": "/team-logos/NSH.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/nashville-predators/line-combinations",
-      "updatedAt": "2026-12-25T21:49:49.842399+00:00",
+      "updatedAt": "2026-12-26T20:38:58.558647+00:00",
       "forwards": [
         {
           "line": 1,
@@ -3339,7 +3343,7 @@
       "logoPath": "/team-logos/NYI.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/new-york-islanders/line-combinations",
-      "updatedAt": "2026-12-25T21:49:50.775521+00:00",
+      "updatedAt": "2026-12-26T20:38:59.489441+00:00",
       "forwards": [
         {
           "line": 1,
@@ -3386,7 +3390,7 @@
             "name": "Casey Cizikas"
           },
           "rw": {
-            "name": "Pierre Engvall"
+            "name": "Tony DeAngelo"
           }
         }
       ],
@@ -3464,7 +3468,7 @@
               "name": "Quinn Finley"
             },
             {
-              "name": "Matthew Schaefer"
+              "name": "Tony DeAngelo"
             }
           ]
         }
@@ -3494,7 +3498,7 @@
               "name": "Casey Cizikas"
             },
             {
-              "name": "Pierre Engvall"
+              "name": "Emil Heineman"
             },
             {
               "name": "Ben Hutton"
@@ -3515,16 +3519,16 @@
           "position": "L"
         },
         {
+          "name": "Pierre Engvall",
+          "position": "L"
+        },
+        {
           "name": "Bo Horvat",
           "position": "C"
         },
         {
           "name": "Kyle Palmieri",
           "position": "C"
-        },
-        {
-          "name": "Tony DeAngelo",
-          "position": "D"
         },
         {
           "name": "Ryan Pulock",
@@ -3548,7 +3552,7 @@
       "logoPath": "/team-logos/NYR.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/new-york-rangers/line-combinations",
-      "updatedAt": "2026-12-25T21:49:51.715628+00:00",
+      "updatedAt": "2026-12-26T20:39:00.626508+00:00",
       "forwards": [
         {
           "line": 1,
@@ -3589,13 +3593,13 @@
         {
           "line": 4,
           "lw": {
-            "name": "Max Sasson"
+            "name": "Jaroslav Chmelar"
           },
           "c": {
             "name": "Noah Laba"
           },
           "rw": {
-            "name": "Jaroslav Chmelar"
+            "name": "Matt Rempe"
           }
         }
       ],
@@ -3728,7 +3732,7 @@
           "position": "R"
         },
         {
-          "name": "Matt Rempe",
+          "name": "Max Sasson",
           "position": "C"
         },
         {
@@ -3765,7 +3769,7 @@
       "logoPath": "/team-logos/OTT.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/ottawa-senators/line-combinations",
-      "updatedAt": "2026-12-25T21:49:52.663826+00:00",
+      "updatedAt": "2026-12-26T20:39:01.502295+00:00",
       "forwards": [
         {
           "line": 1,
@@ -3958,7 +3962,7 @@
       "logoPath": "/team-logos/PHI.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/philadelphia-flyers/line-combinations",
-      "updatedAt": "2026-12-25T21:49:53.602683+00:00",
+      "updatedAt": "2026-12-26T20:39:02.394829+00:00",
       "forwards": [
         {
           "line": 1,
@@ -4124,6 +4128,10 @@
       ],
       "scratches": [
         {
+          "name": "Alex Bump",
+          "position": "L"
+        },
+        {
           "name": "Nikita Grebenkin",
           "position": "R"
         },
@@ -4153,7 +4161,7 @@
       "logoPath": "/team-logos/PIT.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/pittsburgh-penguins/line-combinations",
-      "updatedAt": "2026-12-25T21:49:54.596656+00:00",
+      "updatedAt": "2026-12-26T20:39:03.348348+00:00",
       "forwards": [
         {
           "line": 1,
@@ -4217,28 +4225,28 @@
         {
           "pair": 2,
           "ld": {
-            "name": "Declan Carlile"
-          },
-          "rd": {
-            "name": "Kris Letang"
-          }
-        },
-        {
-          "pair": 3,
-          "ld": {
             "name": "Nick Blankenburg"
           },
           "rd": {
             "name": "Kaedan Korczak"
           }
+        },
+        {
+          "pair": 3,
+          "ld": {
+            "name": "Declan Carlile"
+          },
+          "rd": {
+            "name": "Kris Letang"
+          }
         }
       ],
       "goalies": {
         "starter": {
-          "name": "Sergei Murashov"
+          "name": "Arturs Silovs"
         },
         "backup": {
-          "name": "Arturs Silovs"
+          "name": "Sergei Murashov"
         }
       },
       "powerPlay": [
@@ -4325,6 +4333,10 @@
           "position": "R"
         },
         {
+          "name": "David Gustafsson",
+          "position": "C"
+        },
+        {
           "name": "Blake Lizotte",
           "position": "C"
         },
@@ -4362,7 +4374,7 @@
       "logoPath": "/team-logos/SEA.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/seattle-kraken/line-combinations",
-      "updatedAt": "2026-12-25T21:49:55.574098+00:00",
+      "updatedAt": "2026-12-26T20:39:04.255896+00:00",
       "forwards": [
         {
           "line": 1,
@@ -4563,12 +4575,12 @@
       "logoPath": "/team-logos/SJS.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/san-jose-sharks/line-combinations",
-      "updatedAt": "2026-12-25T21:49:56.505366+00:00",
+      "updatedAt": "2026-12-26T20:39:05.107198+00:00",
       "forwards": [
         {
           "line": 1,
           "lw": {
-            "name": "Collin Graf"
+            "name": "Ivar Stenberg"
           },
           "c": {
             "name": "Macklin Celebrini"
@@ -4595,10 +4607,10 @@
             "name": "Mason Marchment"
           },
           "c": {
-            "name": "Michael Misa"
+            "name": "Adam Gaudette"
           },
           "rw": {
-            "name": "Cameron Lund"
+            "name": "Collin Graf"
           }
         },
         {
@@ -4610,7 +4622,7 @@
             "name": "Zack Ostapchuk"
           },
           "rw": {
-            "name": "Adam Gaudette"
+            "name": "Ty Dellandrea"
           }
         }
       ],
@@ -4656,7 +4668,7 @@
           "unit": 1,
           "players": [
             {
-              "name": "Michael Misa"
+              "name": "Ivar Stenberg"
             },
             {
               "name": "Alexander Wennberg"
@@ -4735,16 +4747,12 @@
           "position": "L"
         },
         {
-          "name": "Ty Dellandrea",
-          "position": "C"
-        },
-        {
           "name": "Cam Lund",
           "position": "C"
         },
         {
-          "name": "Ivar Stenberg",
-          "position": "L"
+          "name": "Michael Misa",
+          "position": "C"
         },
         {
           "name": "Nolan Allan",
@@ -4764,7 +4772,7 @@
       "logoPath": "/team-logos/STL.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/st-louis-blues/line-combinations",
-      "updatedAt": "2026-12-25T21:49:57.439694+00:00",
+      "updatedAt": "2026-12-26T20:39:06.032468+00:00",
       "forwards": [
         {
           "line": 1,
@@ -4957,7 +4965,7 @@
       "logoPath": "/team-logos/TBL.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/tampa-bay-lightning/line-combinations",
-      "updatedAt": "2026-12-25T21:49:58.368392+00:00",
+      "updatedAt": "2026-12-26T20:39:06.900316+00:00",
       "forwards": [
         {
           "line": 1,
@@ -4974,10 +4982,10 @@
         {
           "line": 2,
           "lw": {
-            "name": "Anthony Cirelli"
+            "name": "Brandon Hagel"
           },
           "c": {
-            "name": "Sam O'Reilly"
+            "name": "Anthony Cirelli"
           },
           "rw": {
             "name": "Jake Guentzel"
@@ -5001,7 +5009,7 @@
             "name": "Jeffrey Viel"
           },
           "c": {
-            "name": "Lucas Mercuri"
+            "name": "Sam O'Reilly"
           },
           "rw": {
             "name": "Scott Sabourin"
@@ -5059,10 +5067,10 @@
               "name": "Nikita Kucherov"
             },
             {
-              "name": "John Carlson"
+              "name": "Brandon Hagel"
             },
             {
-              "name": "Charle-Edouard D'Astous"
+              "name": "John Carlson"
             }
           ]
         },
@@ -5079,7 +5087,7 @@
               "name": "Sam O'Reilly"
             },
             {
-              "name": "Victor Hedman"
+              "name": "Charle-Edouard D'Astous"
             },
             {
               "name": "Ilya Mikheyev"
@@ -5133,12 +5141,12 @@
           "position": "C"
         },
         {
-          "name": "Brandon Hagel",
-          "position": "L"
-        },
-        {
           "name": "Pontus Holmberg",
           "position": "R"
+        },
+        {
+          "name": "Lucas Mercuri",
+          "position": "C"
         },
         {
           "name": "Max Crozier",
@@ -5158,7 +5166,7 @@
       "logoPath": "/team-logos/TOR.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/toronto-maple-leafs/line-combinations",
-      "updatedAt": "2026-12-25T21:49:59.289294+00:00",
+      "updatedAt": "2026-12-26T20:39:07.835257+00:00",
       "forwards": [
         {
           "line": 1,
@@ -5181,13 +5189,13 @@
             "name": "John Tavares"
           },
           "rw": {
-            "name": "Easton Cowan"
+            "name": "Gavin McKenna"
           }
         },
         {
           "line": 3,
           "lw": {
-            "name": "Gavin McKenna"
+            "name": "Easton Cowan"
           },
           "c": {
             "name": "Colton Sissons"
@@ -5231,7 +5239,7 @@
         {
           "pair": 3,
           "ld": {
-            "name": "Dakota Mermis"
+            "name": "Chris Tanev"
           },
           "rd": {
             "name": "Ben Danford"
@@ -5316,7 +5324,7 @@
               "name": "Easton Cowan"
             },
             {
-              "name": "Dakota Mermis"
+              "name": "Chris Tanev"
             },
             {
               "name": "Darren Raddysh"
@@ -5338,11 +5346,11 @@
           "position": "D"
         },
         {
-          "name": "Marshall Rifai",
+          "name": "Dakota Mermis",
           "position": "D"
         },
         {
-          "name": "Chris Tanev",
+          "name": "Marshall Rifai",
           "position": "D"
         }
       ],
@@ -5355,7 +5363,7 @@
       "logoPath": "/team-logos/UTA.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/utah-mammoth/line-combinations",
-      "updatedAt": "2026-12-25T21:50:00.296517+00:00",
+      "updatedAt": "2026-12-26T20:39:08.735538+00:00",
       "forwards": [
         {
           "line": 1,
@@ -5552,7 +5560,7 @@
       "logoPath": "/team-logos/VAN.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/vancouver-canucks/line-combinations",
-      "updatedAt": "2026-12-25T21:50:01.269798+00:00",
+      "updatedAt": "2026-12-26T20:39:09.607268+00:00",
       "forwards": [
         {
           "line": 1,
@@ -5581,19 +5589,19 @@
         {
           "line": 3,
           "lw": {
-            "name": "Brendan Gallagher"
+            "name": "Jonathan Lekkerimaki"
           },
           "c": {
             "name": "Jacob Quillan"
           },
           "rw": {
-            "name": "Jonathan Lekkerimaki"
+            "name": "Brendan Gallagher"
           }
         },
         {
           "line": 4,
           "lw": {
-            "name": "Cole Reinhardt"
+            "name": "Arshdeep Bains"
           },
           "c": {
             "name": "Chase Wouters"
@@ -5619,7 +5627,7 @@
             "name": "Jamie Oleksiak"
           },
           "rd": {
-            "name": "Luke Schenn"
+            "name": "Tom Willander"
           }
         },
         {
@@ -5628,7 +5636,7 @@
             "name": "Kirill Kudryavtsev"
           },
           "rd": {
-            "name": "Tom Willander"
+            "name": "Luke Schenn"
           }
         }
       ],
@@ -5665,7 +5673,7 @@
           "unit": 2,
           "players": [
             {
-              "name": "Brendan Gallagher"
+              "name": "Paul Cotter"
             },
             {
               "name": "Linus Karlsson"
@@ -5674,7 +5682,7 @@
               "name": "Drew O'Connor"
             },
             {
-              "name": "Paul Cotter"
+              "name": "Tom Willander"
             },
             {
               "name": "Kirill Kudryavtsev"
@@ -5720,10 +5728,6 @@
       ],
       "scratches": [
         {
-          "name": "Arshdeep Bains",
-          "position": "L"
-        },
-        {
           "name": "Filip Chytil",
           "position": "C"
         },
@@ -5734,6 +5738,10 @@
         {
           "name": "Elias Pettersson",
           "position": "C"
+        },
+        {
+          "name": "Cole Reinhardt",
+          "position": "L"
         },
         {
           "name": "Guillaume Brisebois",
@@ -5765,7 +5773,7 @@
       "logoPath": "/team-logos/VGK.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/vegas-golden-knights/line-combinations",
-      "updatedAt": "2026-12-25T21:50:02.228694+00:00",
+      "updatedAt": "2026-12-26T20:39:10.478158+00:00",
       "forwards": [
         {
           "line": 1,
@@ -5847,10 +5855,10 @@
       ],
       "goalies": {
         "starter": {
-          "name": "Carter Hart"
+          "name": "Adin Hill"
         },
         "backup": {
-          "name": "Adin Hill"
+          "name": "Carter Hart"
         }
       },
       "powerPlay": [
@@ -5943,6 +5951,10 @@
         {
           "name": "Rasmus Andersson",
           "position": "D"
+        },
+        {
+          "name": "Viliam Kmec",
+          "position": "D"
         }
       ],
       "injuries": []
@@ -5954,7 +5966,7 @@
       "logoPath": "/team-logos/WSH.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/washington-capitals/line-combinations",
-      "updatedAt": "2026-12-25T21:50:03.164154+00:00",
+      "updatedAt": "2026-12-26T20:39:11.333419+00:00",
       "forwards": [
         {
           "line": 1,
@@ -5983,25 +5995,25 @@
         {
           "line": 3,
           "lw": {
-            "name": "Anthony Beauvillier"
+            "name": "Alex Ovechkin"
           },
           "c": {
             "name": "Dylan Strome"
           },
           "rw": {
-            "name": "Jordan Kyrou"
+            "name": "Anthony Beauvillier"
           }
         },
         {
           "line": 4,
           "lw": {
-            "name": "Alex Ovechkin"
+            "name": "Ivan Miroshnichenko"
           },
           "c": {
             "name": "Justin Sourdif"
           },
           "rw": {
-            "name": "Ivan Miroshnichenko"
+            "name": "Ethen Frank"
           }
         }
       ],
@@ -6073,7 +6085,7 @@
               "name": "Dylan Strome"
             },
             {
-              "name": "Jordan Kyrou"
+              "name": "Ethen Frank"
             },
             {
               "name": "Alex Ovechkin"
@@ -6122,12 +6134,12 @@
       ],
       "scratches": [
         {
-          "name": "Ethen Frank",
-          "position": "R"
-        },
-        {
           "name": "Boone Jenner",
           "position": "C"
+        },
+        {
+          "name": "Jordan Kyrou",
+          "position": "R"
         },
         {
           "name": "Jakob Chychrun",
@@ -6147,7 +6159,7 @@
       "logoPath": "/team-logos/WPG.png",
       "source": "Daily Faceoff",
       "sourceUrl": "https://www.dailyfaceoff.com/teams/winnipeg-jets/line-combinations",
-      "updatedAt": "2026-12-25T21:50:04.105953+00:00",
+      "updatedAt": "2026-12-26T20:39:12.202706+00:00",
       "forwards": [
         {
           "line": 1,
@@ -6170,31 +6182,31 @@
             "name": "Morgan Barron"
           },
           "rw": {
-            "name": "Gabriel Vilardi"
+            "name": "Dawson Mercer"
           }
         },
         {
           "line": 3,
           "lw": {
-            "name": "Alex Iafallo"
+            "name": "Isak Rosen"
           },
           "c": {
             "name": "Adam Lowry"
           },
           "rw": {
-            "name": "Dawson Mercer"
+            "name": "Alex Iafallo"
           }
         },
         {
           "line": 4,
           "lw": {
-            "name": "Cole Koepke"
+            "name": "Noah Gregor"
           },
           "c": {
             "name": "Vladislav Namestnikov"
           },
           "rw": {
-            "name": "Isak Rosen"
+            "name": "Tyrel Bauer"
           }
         }
       ],
@@ -6205,7 +6217,7 @@
             "name": "Josh Morrissey"
           },
           "rd": {
-            "name": "Mario Ferraro"
+            "name": "Elias Salomonsson"
           }
         },
         {
@@ -6220,7 +6232,7 @@
         {
           "pair": 3,
           "ld": {
-            "name": "Haydn Fleury"
+            "name": "Mario Ferraro"
           },
           "rd": {
             "name": "Henry Thrun"
@@ -6240,7 +6252,7 @@
           "unit": 1,
           "players": [
             {
-              "name": "Gabriel Vilardi"
+              "name": "Viggo Bj\u00f6rck"
             },
             {
               "name": "Mark Scheifele"
@@ -6260,7 +6272,7 @@
           "unit": 2,
           "players": [
             {
-              "name": "Viggo Bj\u00f6rck"
+              "name": "Isak Rosen"
             },
             {
               "name": "Dawson Mercer"
@@ -6315,11 +6327,19 @@
       ],
       "scratches": [
         {
+          "name": "Cole Koepke",
+          "position": "L"
+        },
+        {
+          "name": "Gabriel Vilardi",
+          "position": "C"
+        },
+        {
           "name": "Dylan DeMelo",
           "position": "D"
         },
         {
-          "name": "Elias Salomonsson",
+          "name": "Haydn Fleury",
           "position": "D"
         },
         {
